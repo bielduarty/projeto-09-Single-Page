@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel Rocha Duarte Vizinho">
+    <meta name="description" content="Exemplo de layout com depoimentos em colunas utilizando HTML e CSS.">
+    <meta name="keywords" content="HTML, CSS, layout, depoimentos, colunas, web design">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Friv - The Games Zone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/img/console.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <a href="#hero" class="logo">
+            <img class="logo-img" src="assets/img/LogoFriv.jpg" alt="Logo Friv">
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#gallery">Mais jogados do Friv</a></li>
+                <li><a href="#testimonials">Comentários</a></li>
+                <li><a href="#contact">Criar perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content blur-box">
+                <h1 class="hero-title">
+                    Seja bem vindo ao melhor site, O Friv jogos
+                    <img class="hero-logo" src="assets/img/LogoFriv.jpg" alt="Logo Friv">
+                </h1>
+
+                <p class="hero-subtitle">Conheça os mais jogados do Friv</p>
+
+                <a href="#gallery" class="hero-button">Play Games</a>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Aqui estão os top 3 jogos</h2>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <p>1º. Fireboy and Watergirl</p>
+                        <img src="assets/img/fireboy.jpg" alt="Fireboy and Watergirl">
+                    </div>
+
+                    <div class="gallery-item">
+                        <p>2º. Extreme Pamplona</p>
+                        <img src="assets/img/power.jpg" alt="Extreme Pamplona">
+                    </div>
+
+                    <div class="gallery-item">
+                        <p>3º. Skywire</p>
+                        <img src="assets/img/skywire.jpg" alt="Skywire">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTEMUNHOS -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title">Comentários</h2>
+
+                <div class="testimonials-grid">
+
+                    <article class="testimonial-card">
+                        <img src="assets/img/anonimo.jpg" alt="Foto anônima" class="testimonial-avatar">
+                        <blockquote>
+                            “Adoro jogar no Friv! A variedade de jogos é incrível e sempre encontro algo novo para me divertir.
+                            Recomendo para todos os meus amigos!”
+                        </blockquote>
+                        <cite>Jogador01</cite>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <img src="assets/img/anonimo.jpg" alt="Foto anônima" class="testimonial-avatar">
+                        <blockquote>
+                            “O Friv é meu site favorito para jogos online. Interface fácil, jogos divertidos e nunca fico entediado!”
+                        </blockquote>
+                        <cite>Jogador02</cite>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FORM -->
+        <section id="contact" class="contact-section">
+            <div class="form-container">
+                <h2 class="section-title">Criar perfil rápido</h2>
+
+                <form>
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="user_name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="user_email" required>
+                    </div>
+
+                    <button type="submit" class="submit-button">Enviar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Gabriel Rocha Duarte Vizinho - The Games Zone. Conteúdo original protegido.</p>
+    </footer>
+
+</body>
+</html>
